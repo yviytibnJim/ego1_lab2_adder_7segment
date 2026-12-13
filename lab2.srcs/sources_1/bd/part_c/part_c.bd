@@ -1,0 +1,1134 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x3C72EB403C72EB40",
+      "device": "xc7a35tcsg324-1",
+      "name": "part_c",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "inv_sw0": "",
+      "or2_const1": "",
+      "fa0_xor1": "",
+      "fa0_xor2": "",
+      "fa0_and1": "",
+      "fa0_and2": "",
+      "fa0_or": "",
+      "fa1_xor1": "",
+      "fa1_xor2": "",
+      "fa1_and1": "",
+      "fa1_and2": "",
+      "fa1_or": "",
+      "fa2_xor1": "",
+      "fa2_xor2": "",
+      "fa2_and1": "",
+      "fa2_and2": "",
+      "fa2_or": "",
+      "fa3_xor1": "",
+      "fa3_xor2": "",
+      "fa3_and1": "",
+      "fa3_and2": "",
+      "fa3_or": "",
+      "inv_c4": "",
+      "inv_s3": "",
+      "inv_s2": "",
+      "dd1_or_s3s2": "",
+      "dd1_and_t1": "",
+      "dd1_and3_p2": "",
+      "dd1_or_p1": "",
+      "dd1_and_p1": "",
+      "dd1_and2_p0a": "",
+      "dd1_and3_p0b": "",
+      "dd1_or_p0": "",
+      "inv_p2": "",
+      "inv_p1": "",
+      "inv_p0": "",
+      "inv_s1": "",
+      "dd2_or_p0s1": "",
+      "dd2_and_t0": "",
+      "dd2_or_t0": "",
+      "dd2_and2_m3a": "",
+      "dd2_and3_m3b": "",
+      "dd2_or_m3": "",
+      "dd2_and2_m2a": "",
+      "dd2_and2_m2b": "",
+      "dd2_and2_m2c": "",
+      "dd2_or3_m2": "",
+      "dd2_and3_m1a": "",
+      "dd2_and3_m1c": "",
+      "dd2_or3_m1": "",
+      "inv_t1": "",
+      "inv_t0": "",
+      "hex1_or_ad": "",
+      "hex1_or_c": "",
+      "hex1_and_f": "",
+      "inv_m2": "",
+      "inv_m1": "",
+      "inv_m0": "",
+      "dec_and2_0": "",
+      "dec_and2_1": "",
+      "dec_or4_0": "",
+      "dec_and2_2": "",
+      "dec_and2_3": "",
+      "dec_or3_0": "",
+      "dec_or3_1": "",
+      "dec_and2_4": "",
+      "dec_and2_5": "",
+      "dec_and2_6": "",
+      "dec_and3_0": "",
+      "dec_or5_0": "",
+      "dec_and2_7": "",
+      "dec_and2_8": "",
+      "dec_or2_0": "",
+      "dec_and2_9": "",
+      "dec_and2_10": "",
+      "dec_and2_11": "",
+      "dec_or4_1": "",
+      "dec_and2_12": "",
+      "dec_and2_13": "",
+      "dec_and2_14": "",
+      "dec_or4_2": ""
+    },
+    "ports": {
+      "sw0": {
+        "direction": "I"
+      },
+      "sw1": {
+        "direction": "I"
+      },
+      "sw2": {
+        "direction": "I"
+      },
+      "sw3": {
+        "direction": "I"
+      },
+      "sw4": {
+        "direction": "I"
+      },
+      "sw5": {
+        "direction": "I"
+      },
+      "sw6": {
+        "direction": "I"
+      },
+      "sw7": {
+        "direction": "I"
+      },
+      "cin": {
+        "direction": "I"
+      },
+      "d1_0": {
+        "direction": "O"
+      },
+      "d0_0": {
+        "direction": "O"
+      },
+      "d1_1": {
+        "direction": "O"
+      },
+      "d0_1": {
+        "direction": "O"
+      },
+      "d1_2": {
+        "direction": "O"
+      },
+      "d0_2": {
+        "direction": "O"
+      },
+      "d1_3": {
+        "direction": "O"
+      },
+      "d0_3": {
+        "direction": "O"
+      },
+      "d1_4": {
+        "direction": "O"
+      },
+      "d0_4": {
+        "direction": "O"
+      },
+      "d1_5": {
+        "direction": "O"
+      },
+      "d0_5": {
+        "direction": "O"
+      },
+      "d1_6": {
+        "direction": "O"
+      },
+      "d0_6": {
+        "direction": "O"
+      },
+      "seg_d1": {
+        "direction": "O"
+      },
+      "seg_d0": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "inv_sw0": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_sw0_0"
+      },
+      "or2_const1": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_or2_const1_0"
+      },
+      "fa0_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa0_xor1_0"
+      },
+      "fa0_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa0_xor2_0"
+      },
+      "fa0_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa0_and1_0"
+      },
+      "fa0_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa0_and2_0"
+      },
+      "fa0_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_fa0_or_0"
+      },
+      "fa1_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa1_xor1_0"
+      },
+      "fa1_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa1_xor2_0"
+      },
+      "fa1_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa1_and1_0"
+      },
+      "fa1_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa1_and2_0"
+      },
+      "fa1_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_fa1_or_0"
+      },
+      "fa2_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa2_xor1_0"
+      },
+      "fa2_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa2_xor2_0"
+      },
+      "fa2_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa2_and1_0"
+      },
+      "fa2_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa2_and2_0"
+      },
+      "fa2_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_fa2_or_0"
+      },
+      "fa3_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa3_xor1_0"
+      },
+      "fa3_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_c_fa3_xor2_0"
+      },
+      "fa3_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa3_and1_0"
+      },
+      "fa3_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_fa3_and2_0"
+      },
+      "fa3_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_fa3_or_0"
+      },
+      "inv_c4": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_c4_0"
+      },
+      "inv_s3": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_s3_0"
+      },
+      "inv_s2": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_s2_0"
+      },
+      "dd1_or_s3s2": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd1_or_s3s2_0"
+      },
+      "dd1_and_t1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd1_and_t1_0"
+      },
+      "dd1_and3_p2": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dd1_and3_p2_0"
+      },
+      "dd1_or_p1": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd1_or_p1_0"
+      },
+      "dd1_and_p1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd1_and_p1_0"
+      },
+      "dd1_and2_p0a": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd1_and2_p0a_0"
+      },
+      "dd1_and3_p0b": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dd1_and3_p0b_0"
+      },
+      "dd1_or_p0": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd1_or_p0_0"
+      },
+      "inv_p2": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_p2_0"
+      },
+      "inv_p1": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_p1_0"
+      },
+      "inv_p0": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_p0_0"
+      },
+      "inv_s1": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_s1_0"
+      },
+      "dd2_or_p0s1": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd2_or_p0s1_0"
+      },
+      "dd2_and_t0": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd2_and_t0_0"
+      },
+      "dd2_or_t0": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd2_or_t0_0"
+      },
+      "dd2_and2_m3a": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd2_and2_m3a_0"
+      },
+      "dd2_and3_m3b": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dd2_and3_m3b_0"
+      },
+      "dd2_or_m3": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dd2_or_m3_0"
+      },
+      "dd2_and2_m2a": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd2_and2_m2a_0"
+      },
+      "dd2_and2_m2b": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd2_and2_m2b_0"
+      },
+      "dd2_and2_m2c": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dd2_and2_m2c_0"
+      },
+      "dd2_or3_m2": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "part_c_dd2_or3_m2_0"
+      },
+      "dd2_and3_m1a": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dd2_and3_m1a_0"
+      },
+      "dd2_and3_m1c": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dd2_and3_m1c_0"
+      },
+      "dd2_or3_m1": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "part_c_dd2_or3_m1_0"
+      },
+      "inv_t1": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_t1_0"
+      },
+      "inv_t0": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_t0_0"
+      },
+      "hex1_or_ad": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_hex1_or_ad_0"
+      },
+      "hex1_or_c": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_hex1_or_c_0"
+      },
+      "hex1_and_f": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_hex1_and_f_0"
+      },
+      "inv_m2": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_m2_0"
+      },
+      "inv_m1": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_m1_0"
+      },
+      "inv_m0": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "part_c_inv_m0_0"
+      },
+      "dec_and2_0": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_0_0"
+      },
+      "dec_and2_1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_1_0"
+      },
+      "dec_or4_0": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "part_c_dec_or4_0_0"
+      },
+      "dec_and2_2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_2_0"
+      },
+      "dec_and2_3": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_3_0"
+      },
+      "dec_or3_0": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "part_c_dec_or3_0_0"
+      },
+      "dec_or3_1": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "part_c_dec_or3_1_0"
+      },
+      "dec_and2_4": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_4_0"
+      },
+      "dec_and2_5": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_5_0"
+      },
+      "dec_and2_6": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_6_0"
+      },
+      "dec_and3_0": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "part_c_dec_and3_0_0"
+      },
+      "dec_or5_0": {
+        "vlnv": "xilinx.com:xup:xup_or5:1.0",
+        "xci_name": "part_c_dec_or5_0_0"
+      },
+      "dec_and2_7": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_7_0"
+      },
+      "dec_and2_8": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_8_0"
+      },
+      "dec_or2_0": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_c_dec_or2_0_0"
+      },
+      "dec_and2_9": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_9_0"
+      },
+      "dec_and2_10": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_10_0"
+      },
+      "dec_and2_11": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_11_0"
+      },
+      "dec_or4_1": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "part_c_dec_or4_1_0"
+      },
+      "dec_and2_12": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_12_0"
+      },
+      "dec_and2_13": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_13_0"
+      },
+      "dec_and2_14": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_c_dec_and2_14_0"
+      },
+      "dec_or4_2": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "part_c_dec_or4_2_0"
+      }
+    },
+    "nets": {
+      "sw0_1": {
+        "ports": [
+          "sw0",
+          "inv_sw0/a",
+          "or2_const1/a",
+          "fa0_xor1/a",
+          "fa0_and1/a"
+        ]
+      },
+      "inv_sw0_y": {
+        "ports": [
+          "inv_sw0/y",
+          "or2_const1/b"
+        ]
+      },
+      "sw4_1": {
+        "ports": [
+          "sw4",
+          "fa0_xor1/b",
+          "fa0_and1/b"
+        ]
+      },
+      "fa0_xor1_y": {
+        "ports": [
+          "fa0_xor1/y",
+          "fa0_xor2/a",
+          "fa0_and2/a"
+        ]
+      },
+      "fa0_and1_y": {
+        "ports": [
+          "fa0_and1/y",
+          "fa0_or/a"
+        ]
+      },
+      "fa0_and2_y": {
+        "ports": [
+          "fa0_and2/y",
+          "fa0_or/b"
+        ]
+      },
+      "sw1_1": {
+        "ports": [
+          "sw1",
+          "fa1_xor1/a",
+          "fa1_and1/a"
+        ]
+      },
+      "sw5_1": {
+        "ports": [
+          "sw5",
+          "fa1_xor1/b",
+          "fa1_and1/b"
+        ]
+      },
+      "fa1_xor1_y": {
+        "ports": [
+          "fa1_xor1/y",
+          "fa1_xor2/a",
+          "fa1_and2/a"
+        ]
+      },
+      "fa1_and1_y": {
+        "ports": [
+          "fa1_and1/y",
+          "fa1_or/a"
+        ]
+      },
+      "fa1_and2_y": {
+        "ports": [
+          "fa1_and2/y",
+          "fa1_or/b"
+        ]
+      },
+      "sw2_1": {
+        "ports": [
+          "sw2",
+          "fa2_xor1/a",
+          "fa2_and1/a"
+        ]
+      },
+      "sw6_1": {
+        "ports": [
+          "sw6",
+          "fa2_xor1/b",
+          "fa2_and1/b"
+        ]
+      },
+      "fa2_xor1_y": {
+        "ports": [
+          "fa2_xor1/y",
+          "fa2_xor2/a",
+          "fa2_and2/a"
+        ]
+      },
+      "fa2_and1_y": {
+        "ports": [
+          "fa2_and1/y",
+          "fa2_or/a"
+        ]
+      },
+      "fa2_and2_y": {
+        "ports": [
+          "fa2_and2/y",
+          "fa2_or/b"
+        ]
+      },
+      "sw3_1": {
+        "ports": [
+          "sw3",
+          "fa3_xor1/a",
+          "fa3_and1/a"
+        ]
+      },
+      "sw7_1": {
+        "ports": [
+          "sw7",
+          "fa3_xor1/b",
+          "fa3_and1/b"
+        ]
+      },
+      "fa3_xor1_y": {
+        "ports": [
+          "fa3_xor1/y",
+          "fa3_xor2/a",
+          "fa3_and2/a"
+        ]
+      },
+      "fa3_and1_y": {
+        "ports": [
+          "fa3_and1/y",
+          "fa3_or/a"
+        ]
+      },
+      "fa3_and2_y": {
+        "ports": [
+          "fa3_and2/y",
+          "fa3_or/b"
+        ]
+      },
+      "cin_1": {
+        "ports": [
+          "cin",
+          "fa0_xor2/b",
+          "fa0_and2/b"
+        ]
+      },
+      "fa0_or_y": {
+        "ports": [
+          "fa0_or/y",
+          "fa1_xor2/b",
+          "fa1_and2/b"
+        ]
+      },
+      "fa1_or_y": {
+        "ports": [
+          "fa1_or/y",
+          "fa2_xor2/b",
+          "fa2_and2/b"
+        ]
+      },
+      "fa2_or_y": {
+        "ports": [
+          "fa2_or/y",
+          "fa3_xor2/b",
+          "fa3_and2/b"
+        ]
+      },
+      "fa3_or_y": {
+        "ports": [
+          "fa3_or/y",
+          "inv_c4/a",
+          "dd1_and_t1/a",
+          "dd1_and3_p2/a",
+          "dd1_and3_p0b/a"
+        ]
+      },
+      "fa3_xor2_y": {
+        "ports": [
+          "fa3_xor2/y",
+          "inv_s3/a",
+          "dd1_or_s3s2/a",
+          "dd1_and_p1/a",
+          "dd1_and3_p0b/b"
+        ]
+      },
+      "fa2_xor2_y": {
+        "ports": [
+          "fa2_xor2/y",
+          "inv_s2/a",
+          "dd1_or_s3s2/b",
+          "dd1_or_p1/b",
+          "dd1_and2_p0a/b"
+        ]
+      },
+      "dd1_or_s3s2_y": {
+        "ports": [
+          "dd1_or_s3s2/y",
+          "dd1_and_t1/b"
+        ]
+      },
+      "inv_s3_y": {
+        "ports": [
+          "inv_s3/y",
+          "dd1_and3_p2/b"
+        ]
+      },
+      "inv_s2_y": {
+        "ports": [
+          "inv_s2/y",
+          "dd1_and3_p2/c",
+          "dd1_and3_p0b/c"
+        ]
+      },
+      "inv_c4_y": {
+        "ports": [
+          "inv_c4/y",
+          "dd1_or_p1/a",
+          "dd1_and2_p0a/a"
+        ]
+      },
+      "dd1_or_p1_y": {
+        "ports": [
+          "dd1_or_p1/y",
+          "dd1_and_p1/b"
+        ]
+      },
+      "dd1_and2_p0a_y": {
+        "ports": [
+          "dd1_and2_p0a/y",
+          "dd1_or_p0/a"
+        ]
+      },
+      "dd1_and3_p0b_y": {
+        "ports": [
+          "dd1_and3_p0b/y",
+          "dd1_or_p0/b"
+        ]
+      },
+      "dd1_and3_p2_y": {
+        "ports": [
+          "dd1_and3_p2/y",
+          "inv_p2/a",
+          "dd2_or_t0/a",
+          "dd2_and2_m3a/a",
+          "dd2_and2_m2a/a"
+        ]
+      },
+      "dd1_and_p1_y": {
+        "ports": [
+          "dd1_and_p1/y",
+          "inv_p1/a",
+          "dd2_and_t0/a",
+          "dd2_and3_m3b/a",
+          "dd2_and3_m1c/a"
+        ]
+      },
+      "dd1_or_p0_y": {
+        "ports": [
+          "dd1_or_p0/y",
+          "inv_p0/a",
+          "dd2_or_p0s1/a",
+          "dd2_and2_m2b/b",
+          "dd2_and2_m2c/a",
+          "dd2_and3_m1c/b"
+        ]
+      },
+      "fa1_xor2_y": {
+        "ports": [
+          "fa1_xor2/y",
+          "inv_s1/a",
+          "dd2_or_p0s1/b",
+          "dd2_and2_m3a/b",
+          "dd2_and2_m2c/b",
+          "dd2_and3_m1a/c"
+        ]
+      },
+      "dd2_or_p0s1_y": {
+        "ports": [
+          "dd2_or_p0s1/y",
+          "dd2_and_t0/b"
+        ]
+      },
+      "dd2_and_t0_y": {
+        "ports": [
+          "dd2_and_t0/y",
+          "dd2_or_t0/b"
+        ]
+      },
+      "inv_p0_y": {
+        "ports": [
+          "inv_p0/y",
+          "dd2_and3_m3b/b"
+        ]
+      },
+      "inv_s1_y": {
+        "ports": [
+          "inv_s1/y",
+          "dd2_and3_m3b/c",
+          "dd2_and2_m2a/b",
+          "dd2_and3_m1c/c"
+        ]
+      },
+      "dd2_and2_m3a_y": {
+        "ports": [
+          "dd2_and2_m3a/y",
+          "dd2_or_m3/a"
+        ]
+      },
+      "dd2_and3_m3b_y": {
+        "ports": [
+          "dd2_and3_m3b/y",
+          "dd2_or_m3/b"
+        ]
+      },
+      "inv_p1_y": {
+        "ports": [
+          "inv_p1/y",
+          "dd2_and2_m2b/a",
+          "dd2_and3_m1a/b"
+        ]
+      },
+      "dd2_and2_m2a_y": {
+        "ports": [
+          "dd2_and2_m2a/y",
+          "dd2_or3_m2/a",
+          "dd2_or3_m1/b"
+        ]
+      },
+      "dd2_and2_m2b_y": {
+        "ports": [
+          "dd2_and2_m2b/y",
+          "dd2_or3_m2/b"
+        ]
+      },
+      "dd2_and2_m2c_y": {
+        "ports": [
+          "dd2_and2_m2c/y",
+          "dd2_or3_m2/c"
+        ]
+      },
+      "inv_p2_y": {
+        "ports": [
+          "inv_p2/y",
+          "dd2_and3_m1a/a"
+        ]
+      },
+      "dd2_and3_m1a_y": {
+        "ports": [
+          "dd2_and3_m1a/y",
+          "dd2_or3_m1/a"
+        ]
+      },
+      "dd2_and3_m1c_y": {
+        "ports": [
+          "dd2_and3_m1c/y",
+          "dd2_or3_m1/c"
+        ]
+      },
+      "dd1_and_t1_y": {
+        "ports": [
+          "dd1_and_t1/y",
+          "inv_t1/a",
+          "hex1_or_ad/a",
+          "d1_6"
+        ]
+      },
+      "dd2_or_t0_y": {
+        "ports": [
+          "dd2_or_t0/y",
+          "inv_t0/a",
+          "hex1_or_c/b"
+        ]
+      },
+      "inv_t0_y": {
+        "ports": [
+          "inv_t0/y",
+          "hex1_or_ad/b",
+          "hex1_and_f/b",
+          "d1_4"
+        ]
+      },
+      "inv_t1_y": {
+        "ports": [
+          "inv_t1/y",
+          "hex1_or_c/a",
+          "hex1_and_f/a"
+        ]
+      },
+      "hex1_or_ad_y": {
+        "ports": [
+          "hex1_or_ad/y",
+          "d1_0",
+          "d1_3"
+        ]
+      },
+      "or2_const1_y": {
+        "ports": [
+          "or2_const1/y",
+          "d1_1",
+          "seg_d1",
+          "seg_d0"
+        ]
+      },
+      "hex1_or_c_y": {
+        "ports": [
+          "hex1_or_c/y",
+          "d1_2"
+        ]
+      },
+      "hex1_and_f_y": {
+        "ports": [
+          "hex1_and_f/y",
+          "d1_5"
+        ]
+      },
+      "dd2_or3_m2_y": {
+        "ports": [
+          "dd2_or3_m2/y",
+          "inv_m2/a",
+          "dec_and2_0/a",
+          "dec_or3_1/a",
+          "dec_and3_0/a",
+          "dec_and2_10/a",
+          "dec_and2_11/a",
+          "dec_and2_13/a"
+        ]
+      },
+      "dd2_or3_m1_y": {
+        "ports": [
+          "dd2_or3_m1/y",
+          "inv_m1/a",
+          "dec_or4_0/b",
+          "dec_and2_3/a",
+          "dec_and2_5/b",
+          "dec_and2_6/a",
+          "dec_and2_8/a",
+          "dec_and2_12/b",
+          "dec_and2_14/a"
+        ]
+      },
+      "fa0_xor2_y": {
+        "ports": [
+          "fa0_xor2/y",
+          "inv_m0/a",
+          "dec_and2_0/b",
+          "dec_and2_3/b",
+          "dec_or3_1/c",
+          "dec_and3_0/c"
+        ]
+      },
+      "inv_m2_y": {
+        "ports": [
+          "inv_m2/y",
+          "dec_and2_1/a",
+          "dec_or3_0/a",
+          "dec_and2_4/a",
+          "dec_and2_5/a",
+          "dec_and2_7/a",
+          "dec_and2_12/a"
+        ]
+      },
+      "inv_m0_y": {
+        "ports": [
+          "inv_m0/y",
+          "dec_and2_1/b",
+          "dec_and2_2/b",
+          "dec_and2_4/b",
+          "dec_and2_6/b",
+          "dec_and2_7/b",
+          "dec_and2_8/b",
+          "dec_and2_9/b",
+          "dec_and2_11/b",
+          "dec_and2_14/b"
+        ]
+      },
+      "dd2_or_m3_y": {
+        "ports": [
+          "dd2_or_m3/y",
+          "dec_or4_0/a",
+          "dec_or5_0/a",
+          "dec_or4_1/a",
+          "dec_or4_2/a"
+        ]
+      },
+      "dec_and2_0_y": {
+        "ports": [
+          "dec_and2_0/y",
+          "dec_or4_0/c"
+        ]
+      },
+      "dec_and2_1_y": {
+        "ports": [
+          "dec_and2_1/y",
+          "dec_or4_0/d"
+        ]
+      },
+      "dec_or4_0_y": {
+        "ports": [
+          "dec_or4_0/y",
+          "d0_0"
+        ]
+      },
+      "inv_m1_y": {
+        "ports": [
+          "inv_m1/y",
+          "dec_and2_2/a",
+          "dec_or3_1/b",
+          "dec_and3_0/b",
+          "dec_and2_9/a",
+          "dec_and2_10/b",
+          "dec_and2_13/b"
+        ]
+      },
+      "dec_and2_2_y": {
+        "ports": [
+          "dec_and2_2/y",
+          "dec_or3_0/b"
+        ]
+      },
+      "dec_and2_3_y": {
+        "ports": [
+          "dec_and2_3/y",
+          "dec_or3_0/c"
+        ]
+      },
+      "dec_or3_0_y": {
+        "ports": [
+          "dec_or3_0/y",
+          "d0_1"
+        ]
+      },
+      "dec_or3_1_y": {
+        "ports": [
+          "dec_or3_1/y",
+          "d0_2"
+        ]
+      },
+      "dec_and2_4_y": {
+        "ports": [
+          "dec_and2_4/y",
+          "dec_or5_0/b"
+        ]
+      },
+      "dec_and2_5_y": {
+        "ports": [
+          "dec_and2_5/y",
+          "dec_or5_0/c"
+        ]
+      },
+      "dec_and2_6_y": {
+        "ports": [
+          "dec_and2_6/y",
+          "dec_or5_0/d"
+        ]
+      },
+      "dec_and3_0_y": {
+        "ports": [
+          "dec_and3_0/y",
+          "dec_or5_0/e"
+        ]
+      },
+      "dec_or5_0_y": {
+        "ports": [
+          "dec_or5_0/y",
+          "d0_3"
+        ]
+      },
+      "dec_and2_7_y": {
+        "ports": [
+          "dec_and2_7/y",
+          "dec_or2_0/a"
+        ]
+      },
+      "dec_and2_8_y": {
+        "ports": [
+          "dec_and2_8/y",
+          "dec_or2_0/b"
+        ]
+      },
+      "dec_or2_0_y": {
+        "ports": [
+          "dec_or2_0/y",
+          "d0_4"
+        ]
+      },
+      "dec_and2_9_y": {
+        "ports": [
+          "dec_and2_9/y",
+          "dec_or4_1/b"
+        ]
+      },
+      "dec_and2_10_y": {
+        "ports": [
+          "dec_and2_10/y",
+          "dec_or4_1/c"
+        ]
+      },
+      "dec_and2_11_y": {
+        "ports": [
+          "dec_and2_11/y",
+          "dec_or4_1/d"
+        ]
+      },
+      "dec_or4_1_y": {
+        "ports": [
+          "dec_or4_1/y",
+          "d0_5"
+        ]
+      },
+      "dec_and2_12_y": {
+        "ports": [
+          "dec_and2_12/y",
+          "dec_or4_2/b"
+        ]
+      },
+      "dec_and2_13_y": {
+        "ports": [
+          "dec_and2_13/y",
+          "dec_or4_2/c"
+        ]
+      },
+      "dec_and2_14_y": {
+        "ports": [
+          "dec_and2_14/y",
+          "dec_or4_2/d"
+        ]
+      },
+      "dec_or4_2_y": {
+        "ports": [
+          "dec_or4_2/y",
+          "d0_6"
+        ]
+      }
+    }
+  }
+}

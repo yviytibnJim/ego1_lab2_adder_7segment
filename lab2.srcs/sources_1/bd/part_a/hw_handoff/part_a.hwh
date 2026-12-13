@@ -1,0 +1,1431 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Tue Nov 10 17:42:13 2026" VIVADOVERSION="2019.1">
+
+  <SYSTEMINFO ARCH="artix7" BOARD="e-elements.com:ego1:part0:1.0" DEVICE="7a35t" NAME="part_a" PACKAGE="csg324" SPEEDGRADE="-1"/>
+
+  <EXTERNALPORTS>
+    <PORT DIR="I" NAME="v0" SIGIS="undef" SIGNAME="External_Ports_v0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="inv_v0" PORT="a"/>
+        <CONNECTION INSTANCE="or2_const1" PORT="a"/>
+        <CONNECTION INSTANCE="and2_const0" PORT="a"/>
+        <CONNECTION INSTANCE="mux0_and0" PORT="b"/>
+        <CONNECTION INSTANCE="mux0_and1" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="v1" SIGIS="undef" SIGNAME="External_Ports_v1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="comp_or2" PORT="b"/>
+        <CONNECTION INSTANCE="inv_v1" PORT="a"/>
+        <CONNECTION INSTANCE="ca_and2_a2" PORT="b"/>
+        <CONNECTION INSTANCE="mux1_and0" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="v2" SIGIS="undef" SIGNAME="External_Ports_v2">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="comp_or2" PORT="a"/>
+        <CONNECTION INSTANCE="ca_and2_a2" PORT="a"/>
+        <CONNECTION INSTANCE="ca_and2_a1" PORT="a"/>
+        <CONNECTION INSTANCE="mux2_and0" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="v3" SIGIS="undef" SIGNAME="External_Ports_v3">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="comp_and2" PORT="a"/>
+        <CONNECTION INSTANCE="mux3_and0" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_0" SIGIS="undef" SIGNAME="inv_z_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="inv_z" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_0" SIGIS="undef" SIGNAME="dec_or4_0_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or4_0" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_1" SIGIS="undef" SIGNAME="or2_const1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="or2_const1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_1" SIGIS="undef" SIGNAME="dec_or3_0_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or3_0" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_2" SIGIS="undef" SIGNAME="or2_const1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="or2_const1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_2" SIGIS="undef" SIGNAME="dec_or3_1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or3_1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_3" SIGIS="undef" SIGNAME="inv_z_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="inv_z" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_3" SIGIS="undef" SIGNAME="dec_or5_0_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or5_0" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_4" SIGIS="undef" SIGNAME="inv_z_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="inv_z" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_4" SIGIS="undef" SIGNAME="dec_or2_0_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or2_0" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_5" SIGIS="undef" SIGNAME="inv_z_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="inv_z" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_5" SIGIS="undef" SIGNAME="dec_or4_1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or4_1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d1_6" SIGIS="undef" SIGNAME="and2_const0_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="and2_const0" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="d0_6" SIGIS="undef" SIGNAME="dec_or4_2_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="dec_or4_2" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="seg_d1" SIGIS="undef" SIGNAME="or2_const1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="or2_const1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="seg_d0" SIGIS="undef" SIGNAME="or2_const1_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="or2_const1" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+  </EXTERNALPORTS>
+
+  <EXTERNALINTERFACES/>
+
+  <MODULES>
+    <MODULE COREREVISION="1" FULLNAME="/and2_const0" HWVERSION="1.0" INSTANCE="and2_const0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_and2_const0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_v0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_v0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="and2_const0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_and1" PORT="b"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_6"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/ca_and2_a1" HWVERSION="1.0" INSTANCE="ca_and2_a1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_ca_and2_a1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_v1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_v1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="ca_and2_a1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_and1" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/ca_and2_a2" HWVERSION="1.0" INSTANCE="ca_and2_a2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_ca_and2_a2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="ca_and2_a2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_and1" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/comp_and2" HWVERSION="1.0" INSTANCE="comp_and2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_comp_and2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="comp_or2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_or2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_z" PORT="a"/>
+            <CONNECTION INSTANCE="mux0_and1" PORT="a"/>
+            <CONNECTION INSTANCE="mux1_and1" PORT="a"/>
+            <CONNECTION INSTANCE="mux2_and1" PORT="a"/>
+            <CONNECTION INSTANCE="mux3_and1" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/comp_or2" HWVERSION="1.0" INSTANCE="comp_or2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_comp_or2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="comp_or2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_0" HWVERSION="1.0" INSTANCE="dec_and2_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_0" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_1" HWVERSION="1.0" INSTANCE="dec_and2_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_0" PORT="d"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_10" HWVERSION="1.0" INSTANCE="dec_and2_10" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_10_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_10_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_1" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_11" HWVERSION="1.0" INSTANCE="dec_and2_11" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_11_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_11_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_1" PORT="d"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_12" HWVERSION="1.0" INSTANCE="dec_and2_12" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_12_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_12_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_2" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_13" HWVERSION="1.0" INSTANCE="dec_and2_13" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_13_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_13_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_2" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_14" HWVERSION="1.0" INSTANCE="dec_and2_14" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_14_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_14_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_2" PORT="d"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_2" HWVERSION="1.0" INSTANCE="dec_and2_2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or3_0" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_3" HWVERSION="1.0" INSTANCE="dec_and2_3" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_3_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_3_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or3_0" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_4" HWVERSION="1.0" INSTANCE="dec_and2_4" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_4_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_4_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or5_0" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_5" HWVERSION="1.0" INSTANCE="dec_and2_5" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_5_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_5_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or5_0" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_6" HWVERSION="1.0" INSTANCE="dec_and2_6" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_6_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_6_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or5_0" PORT="d"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_7" HWVERSION="1.0" INSTANCE="dec_and2_7" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_7_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_7_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or2_0" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_8" HWVERSION="1.0" INSTANCE="dec_and2_8" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_8_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_8_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or2_0" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and2_9" HWVERSION="1.0" INSTANCE="dec_and2_9" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and2_9_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and2_9_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_1" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_and3_0" HWVERSION="1.0" INSTANCE="dec_and3_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and3" VLNV="xilinx.com:xup:xup_and3:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_and3_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_and3_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or5_0" PORT="e"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or2_0" HWVERSION="1.0" INSTANCE="dec_or2_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or2_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="dec_and2_7_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_7" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="dec_and2_8_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_8" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or2_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_4"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or3_0" HWVERSION="1.0" INSTANCE="dec_or3_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or3" VLNV="xilinx.com:xup:xup_or3:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or3_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="dec_and2_2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="dec_and2_3_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_3" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or3_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_1"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or3_1" HWVERSION="1.0" INSTANCE="dec_or3_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or3" VLNV="xilinx.com:xup:xup_or3:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or3_1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or3_1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_2"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or4_0" HWVERSION="1.0" INSTANCE="dec_or4_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or4" VLNV="xilinx.com:xup:xup_or4:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or4_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="dec_and2_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="d" SIGIS="undef" SIGNAME="dec_and2_1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or4_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or4_1" HWVERSION="1.0" INSTANCE="dec_or4_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or4" VLNV="xilinx.com:xup:xup_or4:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or4_1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="dec_and2_9_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_9" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="dec_and2_10_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_10" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="d" SIGIS="undef" SIGNAME="dec_and2_11_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_11" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or4_1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_5"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or4_2" HWVERSION="1.0" INSTANCE="dec_or4_2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or4" VLNV="xilinx.com:xup:xup_or4:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or4_2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="dec_and2_12_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_12" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="dec_and2_13_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_13" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="d" SIGIS="undef" SIGNAME="dec_and2_14_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_14" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or4_2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_6"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/dec_or5_0" HWVERSION="1.0" INSTANCE="dec_or5_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or5" VLNV="xilinx.com:xup:xup_or5:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_dec_or5_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="dec_and2_4_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_4" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="c" SIGIS="undef" SIGNAME="dec_and2_5_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_5" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="d" SIGIS="undef" SIGNAME="dec_and2_6_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_6" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="e" SIGIS="undef" SIGNAME="dec_and3_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and3_0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="dec_or5_0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d0_3"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_m0" HWVERSION="1.0" INSTANCE="inv_m0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_m0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_m0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_1" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_2" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_4" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_6" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_7" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_8" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_9" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_11" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_14" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_m1" HWVERSION="1.0" INSTANCE="inv_m1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_m1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_m1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_2" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or3_1" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and3_0" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_9" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_10" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_13" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_m2" HWVERSION="1.0" INSTANCE="inv_m2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_m2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_m2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_and2_1" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or3_0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_4" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_5" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_7" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_12" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_v0" HWVERSION="1.0" INSTANCE="inv_v0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_v0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_v0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="or2_const1" PORT="b"/>
+            <CONNECTION INSTANCE="and2_const0" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_v1" HWVERSION="1.0" INSTANCE="inv_v1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_v1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_v1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ca_and2_a1" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/inv_z" HWVERSION="1.0" INSTANCE="inv_z" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_inv" VLNV="xilinx.com:xup:xup_inv:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_inv_z_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="inv_z_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_and0" PORT="a"/>
+            <CONNECTION INSTANCE="mux1_and0" PORT="a"/>
+            <CONNECTION INSTANCE="mux2_and0" PORT="a"/>
+            <CONNECTION INSTANCE="mux3_and0" PORT="a"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_0"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_3"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_4"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_5"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux0_and0" HWVERSION="1.0" INSTANCE="mux0_and0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux0_and0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_z_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_z" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux0_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux0_and1" HWVERSION="1.0" INSTANCE="mux0_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux0_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux0_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux0_or" HWVERSION="1.0" INSTANCE="mux0_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux0_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux0_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_and0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux0_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux0_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_0" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_3" PORT="b"/>
+            <CONNECTION INSTANCE="dec_or3_1" PORT="c"/>
+            <CONNECTION INSTANCE="dec_and3_0" PORT="c"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux1_and0" HWVERSION="1.0" INSTANCE="mux1_and0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux1_and0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_z_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_z" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux1_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux1_and1" HWVERSION="1.0" INSTANCE="mux1_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux1_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="ca_and2_a1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ca_and2_a1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux1_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux1_or" HWVERSION="1.0" INSTANCE="mux1_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux1_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux1_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_and0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux1_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux1_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m1" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or4_0" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_3" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_5" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_6" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_8" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_12" PORT="b"/>
+            <CONNECTION INSTANCE="dec_and2_14" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux2_and0" HWVERSION="1.0" INSTANCE="mux2_and0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux2_and0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_z_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_z" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux2_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux2_and1" HWVERSION="1.0" INSTANCE="mux2_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux2_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="ca_and2_a2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="ca_and2_a2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux2_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux2_or" HWVERSION="1.0" INSTANCE="mux2_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux2_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux2_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_and0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux2_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux2_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_m2" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or3_1" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and3_0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_10" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_11" PORT="a"/>
+            <CONNECTION INSTANCE="dec_and2_13" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux3_and0" HWVERSION="1.0" INSTANCE="mux3_and0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux3_and0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="inv_z_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_z" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_v3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux3_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux3_and1" HWVERSION="1.0" INSTANCE="mux3_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux3_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="comp_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="comp_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="and2_const0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="and2_const0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux3_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/mux3_or" HWVERSION="1.0" INSTANCE="mux3_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_mux3_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="mux3_and0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_and0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="mux3_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="mux3_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="mux3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="dec_or4_0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or5_0" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or4_1" PORT="a"/>
+            <CONNECTION INSTANCE="dec_or4_2" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/or2_const1" HWVERSION="1.0" INSTANCE="or2_const1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_a_or2_const1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_v0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="v0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="inv_v0_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="inv_v0" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="or2_const1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="d1_2"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="seg_d1"/>
+            <CONNECTION INSTANCE="External_Ports" PORT="seg_d0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+  </MODULES>
+
+</EDKSYSTEM>

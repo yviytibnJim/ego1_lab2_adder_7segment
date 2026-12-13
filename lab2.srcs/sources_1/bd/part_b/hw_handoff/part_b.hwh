@@ -1,0 +1,668 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Tue Nov 10 17:43:41 2026" VIVADOVERSION="2019.1">
+
+  <SYSTEMINFO ARCH="artix7" BOARD="e-elements.com:ego1:part0:1.0" DEVICE="7a35t" NAME="part_b" PACKAGE="csg324" SPEEDGRADE="-1"/>
+
+  <EXTERNALPORTS>
+    <PORT DIR="I" NAME="sw0" SIGIS="undef" SIGNAME="External_Ports_sw0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw0"/>
+        <CONNECTION INSTANCE="fa0_xor1" PORT="a"/>
+        <CONNECTION INSTANCE="fa0_and1" PORT="a"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw0" SIGIS="undef" SIGNAME="External_Ports_sw0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw0"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw1" SIGIS="undef" SIGNAME="External_Ports_sw1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw1"/>
+        <CONNECTION INSTANCE="fa1_xor1" PORT="a"/>
+        <CONNECTION INSTANCE="fa1_and1" PORT="a"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw1" SIGIS="undef" SIGNAME="External_Ports_sw1">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw1"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw2" SIGIS="undef" SIGNAME="External_Ports_sw2">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw2"/>
+        <CONNECTION INSTANCE="fa2_xor1" PORT="a"/>
+        <CONNECTION INSTANCE="fa2_and1" PORT="a"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw2" SIGIS="undef" SIGNAME="External_Ports_sw2">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw2"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw3" SIGIS="undef" SIGNAME="External_Ports_sw3">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw3"/>
+        <CONNECTION INSTANCE="fa3_xor1" PORT="a"/>
+        <CONNECTION INSTANCE="fa3_and1" PORT="a"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw3" SIGIS="undef" SIGNAME="External_Ports_sw3">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw3"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw4" SIGIS="undef" SIGNAME="External_Ports_sw4">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw4"/>
+        <CONNECTION INSTANCE="fa0_xor1" PORT="b"/>
+        <CONNECTION INSTANCE="fa0_and1" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw4" SIGIS="undef" SIGNAME="External_Ports_sw4">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw4"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw5" SIGIS="undef" SIGNAME="External_Ports_sw5">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw5"/>
+        <CONNECTION INSTANCE="fa1_xor1" PORT="b"/>
+        <CONNECTION INSTANCE="fa1_and1" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw5" SIGIS="undef" SIGNAME="External_Ports_sw5">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw5"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw6" SIGIS="undef" SIGNAME="External_Ports_sw6">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw6"/>
+        <CONNECTION INSTANCE="fa2_xor1" PORT="b"/>
+        <CONNECTION INSTANCE="fa2_and1" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw6" SIGIS="undef" SIGNAME="External_Ports_sw6">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw6"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="sw7" SIGIS="undef" SIGNAME="External_Ports_sw7">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="led_sw7"/>
+        <CONNECTION INSTANCE="fa3_xor1" PORT="b"/>
+        <CONNECTION INSTANCE="fa3_and1" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="led_sw7" SIGIS="undef" SIGNAME="External_Ports_sw7">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="External_Ports" PORT="sw7"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" NAME="cin" SIGIS="undef" SIGNAME="External_Ports_cin">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa0_xor2" PORT="b"/>
+        <CONNECTION INSTANCE="fa0_and2" PORT="b"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="s0" SIGIS="undef" SIGNAME="fa0_xor2_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa0_xor2" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="s1" SIGIS="undef" SIGNAME="fa1_xor2_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa1_xor2" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="s2" SIGIS="undef" SIGNAME="fa2_xor2_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa2_xor2" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="s3" SIGIS="undef" SIGNAME="fa3_xor2_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa3_xor2" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" NAME="cout" SIGIS="undef" SIGNAME="fa3_or_y">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="fa3_or" PORT="y"/>
+      </CONNECTIONS>
+    </PORT>
+  </EXTERNALPORTS>
+
+  <EXTERNALINTERFACES/>
+
+  <MODULES>
+    <MODULE COREREVISION="1" FULLNAME="/fa0_and1" HWVERSION="1.0" INSTANCE="fa0_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa0_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw4">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa0_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa0_and2" HWVERSION="1.0" INSTANCE="fa0_and2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa0_and2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa0_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_cin">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="cin"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa0_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa0_or" HWVERSION="1.0" INSTANCE="fa0_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa0_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa0_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa0_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_xor2" PORT="b"/>
+            <CONNECTION INSTANCE="fa1_and2" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa0_xor1" HWVERSION="1.0" INSTANCE="fa0_xor1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa0_xor1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw4">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw4"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa0_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_xor2" PORT="a"/>
+            <CONNECTION INSTANCE="fa0_and2" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa0_xor2" HWVERSION="1.0" INSTANCE="fa0_xor2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa0_xor2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa0_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_cin">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="cin"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa0_xor2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="s0"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa1_and1" HWVERSION="1.0" INSTANCE="fa1_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa1_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw5">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa1_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa1_and2" HWVERSION="1.0" INSTANCE="fa1_and2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa1_and2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa1_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa1_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa1_or" HWVERSION="1.0" INSTANCE="fa1_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa1_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa1_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa1_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_xor2" PORT="b"/>
+            <CONNECTION INSTANCE="fa2_and2" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa1_xor1" HWVERSION="1.0" INSTANCE="fa1_xor1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa1_xor1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw1">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw5">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw5"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa1_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_xor2" PORT="a"/>
+            <CONNECTION INSTANCE="fa1_and2" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa1_xor2" HWVERSION="1.0" INSTANCE="fa1_xor2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa1_xor2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa1_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa0_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa0_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa1_xor2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="s1"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa2_and1" HWVERSION="1.0" INSTANCE="fa2_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa2_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw6">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw6"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa2_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa2_and2" HWVERSION="1.0" INSTANCE="fa2_and2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa2_and2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa2_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa2_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa2_or" HWVERSION="1.0" INSTANCE="fa2_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa2_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa2_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa2_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_xor2" PORT="b"/>
+            <CONNECTION INSTANCE="fa3_and2" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa2_xor1" HWVERSION="1.0" INSTANCE="fa2_xor1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa2_xor1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw6">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw6"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa2_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_xor2" PORT="a"/>
+            <CONNECTION INSTANCE="fa2_and2" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa2_xor2" HWVERSION="1.0" INSTANCE="fa2_xor2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa2_xor2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa2_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa1_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa1_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa2_xor2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="s2"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa3_and1" HWVERSION="1.0" INSTANCE="fa3_and1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa3_and1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw7">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw7"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa3_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_or" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa3_and2" HWVERSION="1.0" INSTANCE="fa3_and2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_and2" VLNV="xilinx.com:xup:xup_and2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa3_and2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa3_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa3_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_or" PORT="b"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa3_or" HWVERSION="1.0" INSTANCE="fa3_or" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_or2" VLNV="xilinx.com:xup:xup_or2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa3_or_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa3_and1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_and1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa3_and2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_and2" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa3_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="cout"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa3_xor1" HWVERSION="1.0" INSTANCE="fa3_xor1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa3_xor1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="External_Ports_sw3">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw3"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="External_Ports_sw7">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="sw7"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa3_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_xor2" PORT="a"/>
+            <CONNECTION INSTANCE="fa3_and2" PORT="a"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/fa3_xor2" HWVERSION="1.0" INSTANCE="fa3_xor2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xup_xor2" VLNV="xilinx.com:xup:xup_xor2:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="DELAY" VALUE="3"/>
+        <PARAMETER NAME="Component_Name" VALUE="part_b_fa3_xor2_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" NAME="a" SIGIS="undef" SIGNAME="fa3_xor1_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa3_xor1" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="b" SIGIS="undef" SIGNAME="fa2_or_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="fa2_or" PORT="y"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="y" SIGIS="undef" SIGNAME="fa3_xor2_y">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="s3"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+  </MODULES>
+
+</EDKSYSTEM>

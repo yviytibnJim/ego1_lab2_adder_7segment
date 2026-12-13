@@ -1,0 +1,384 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x1001CD421001CD42",
+      "device": "xc7a35tcsg324-1",
+      "name": "part_b",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "fa0_xor1": "",
+      "fa0_xor2": "",
+      "fa0_and1": "",
+      "fa0_and2": "",
+      "fa0_or": "",
+      "fa1_xor1": "",
+      "fa1_xor2": "",
+      "fa1_and1": "",
+      "fa1_and2": "",
+      "fa1_or": "",
+      "fa2_xor1": "",
+      "fa2_xor2": "",
+      "fa2_and1": "",
+      "fa2_and2": "",
+      "fa2_or": "",
+      "fa3_xor1": "",
+      "fa3_xor2": "",
+      "fa3_and1": "",
+      "fa3_and2": "",
+      "fa3_or": ""
+    },
+    "ports": {
+      "sw0": {
+        "direction": "I"
+      },
+      "led_sw0": {
+        "direction": "O"
+      },
+      "sw1": {
+        "direction": "I"
+      },
+      "led_sw1": {
+        "direction": "O"
+      },
+      "sw2": {
+        "direction": "I"
+      },
+      "led_sw2": {
+        "direction": "O"
+      },
+      "sw3": {
+        "direction": "I"
+      },
+      "led_sw3": {
+        "direction": "O"
+      },
+      "sw4": {
+        "direction": "I"
+      },
+      "led_sw4": {
+        "direction": "O"
+      },
+      "sw5": {
+        "direction": "I"
+      },
+      "led_sw5": {
+        "direction": "O"
+      },
+      "sw6": {
+        "direction": "I"
+      },
+      "led_sw6": {
+        "direction": "O"
+      },
+      "sw7": {
+        "direction": "I"
+      },
+      "led_sw7": {
+        "direction": "O"
+      },
+      "cin": {
+        "direction": "I"
+      },
+      "s0": {
+        "direction": "O"
+      },
+      "s1": {
+        "direction": "O"
+      },
+      "s2": {
+        "direction": "O"
+      },
+      "s3": {
+        "direction": "O"
+      },
+      "cout": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "fa0_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa0_xor1_0"
+      },
+      "fa0_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa0_xor2_0"
+      },
+      "fa0_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa0_and1_0"
+      },
+      "fa0_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa0_and2_0"
+      },
+      "fa0_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_b_fa0_or_0"
+      },
+      "fa1_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa1_xor1_0"
+      },
+      "fa1_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa1_xor2_0"
+      },
+      "fa1_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa1_and1_0"
+      },
+      "fa1_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa1_and2_0"
+      },
+      "fa1_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_b_fa1_or_0"
+      },
+      "fa2_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa2_xor1_0"
+      },
+      "fa2_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa2_xor2_0"
+      },
+      "fa2_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa2_and1_0"
+      },
+      "fa2_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa2_and2_0"
+      },
+      "fa2_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_b_fa2_or_0"
+      },
+      "fa3_xor1": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa3_xor1_0"
+      },
+      "fa3_xor2": {
+        "vlnv": "xilinx.com:xup:xup_xor2:1.0",
+        "xci_name": "part_b_fa3_xor2_0"
+      },
+      "fa3_and1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa3_and1_0"
+      },
+      "fa3_and2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "part_b_fa3_and2_0"
+      },
+      "fa3_or": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "part_b_fa3_or_0"
+      }
+    },
+    "nets": {
+      "sw0_1": {
+        "ports": [
+          "sw0",
+          "led_sw0",
+          "fa0_xor1/a",
+          "fa0_and1/a"
+        ]
+      },
+      "sw1_1": {
+        "ports": [
+          "sw1",
+          "led_sw1",
+          "fa1_xor1/a",
+          "fa1_and1/a"
+        ]
+      },
+      "sw2_1": {
+        "ports": [
+          "sw2",
+          "led_sw2",
+          "fa2_xor1/a",
+          "fa2_and1/a"
+        ]
+      },
+      "sw3_1": {
+        "ports": [
+          "sw3",
+          "led_sw3",
+          "fa3_xor1/a",
+          "fa3_and1/a"
+        ]
+      },
+      "sw4_1": {
+        "ports": [
+          "sw4",
+          "led_sw4",
+          "fa0_xor1/b",
+          "fa0_and1/b"
+        ]
+      },
+      "sw5_1": {
+        "ports": [
+          "sw5",
+          "led_sw5",
+          "fa1_xor1/b",
+          "fa1_and1/b"
+        ]
+      },
+      "sw6_1": {
+        "ports": [
+          "sw6",
+          "led_sw6",
+          "fa2_xor1/b",
+          "fa2_and1/b"
+        ]
+      },
+      "sw7_1": {
+        "ports": [
+          "sw7",
+          "led_sw7",
+          "fa3_xor1/b",
+          "fa3_and1/b"
+        ]
+      },
+      "fa0_xor1_y": {
+        "ports": [
+          "fa0_xor1/y",
+          "fa0_xor2/a",
+          "fa0_and2/a"
+        ]
+      },
+      "fa0_xor2_y": {
+        "ports": [
+          "fa0_xor2/y",
+          "s0"
+        ]
+      },
+      "fa0_and1_y": {
+        "ports": [
+          "fa0_and1/y",
+          "fa0_or/a"
+        ]
+      },
+      "fa0_and2_y": {
+        "ports": [
+          "fa0_and2/y",
+          "fa0_or/b"
+        ]
+      },
+      "fa1_xor1_y": {
+        "ports": [
+          "fa1_xor1/y",
+          "fa1_xor2/a",
+          "fa1_and2/a"
+        ]
+      },
+      "fa1_xor2_y": {
+        "ports": [
+          "fa1_xor2/y",
+          "s1"
+        ]
+      },
+      "fa1_and1_y": {
+        "ports": [
+          "fa1_and1/y",
+          "fa1_or/a"
+        ]
+      },
+      "fa1_and2_y": {
+        "ports": [
+          "fa1_and2/y",
+          "fa1_or/b"
+        ]
+      },
+      "fa2_xor1_y": {
+        "ports": [
+          "fa2_xor1/y",
+          "fa2_xor2/a",
+          "fa2_and2/a"
+        ]
+      },
+      "fa2_xor2_y": {
+        "ports": [
+          "fa2_xor2/y",
+          "s2"
+        ]
+      },
+      "fa2_and1_y": {
+        "ports": [
+          "fa2_and1/y",
+          "fa2_or/a"
+        ]
+      },
+      "fa2_and2_y": {
+        "ports": [
+          "fa2_and2/y",
+          "fa2_or/b"
+        ]
+      },
+      "fa3_xor1_y": {
+        "ports": [
+          "fa3_xor1/y",
+          "fa3_xor2/a",
+          "fa3_and2/a"
+        ]
+      },
+      "fa3_xor2_y": {
+        "ports": [
+          "fa3_xor2/y",
+          "s3"
+        ]
+      },
+      "fa3_and1_y": {
+        "ports": [
+          "fa3_and1/y",
+          "fa3_or/a"
+        ]
+      },
+      "fa3_and2_y": {
+        "ports": [
+          "fa3_and2/y",
+          "fa3_or/b"
+        ]
+      },
+      "cin_1": {
+        "ports": [
+          "cin",
+          "fa0_xor2/b",
+          "fa0_and2/b"
+        ]
+      },
+      "fa0_or_y": {
+        "ports": [
+          "fa0_or/y",
+          "fa1_xor2/b",
+          "fa1_and2/b"
+        ]
+      },
+      "fa1_or_y": {
+        "ports": [
+          "fa1_or/y",
+          "fa2_xor2/b",
+          "fa2_and2/b"
+        ]
+      },
+      "fa2_or_y": {
+        "ports": [
+          "fa2_or/y",
+          "fa3_xor2/b",
+          "fa3_and2/b"
+        ]
+      },
+      "fa3_or_y": {
+        "ports": [
+          "fa3_or/y",
+          "cout"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+# Quick switch active Top Module and Constraints to Part b (4-Bit Ripple-Carry Adder)
+set proj_dir [get_property DIRECTORY [current_project]]
+set proj_name [get_property NAME [current_project]]
+set impl_dir "${proj_dir}/${proj_name}.runs/impl_1"
+
+# Backup any existing bitstreams in impl_1 before switching
+foreach p {part_a part_b part_c} {
+    if {[file exists "${impl_dir}/${p}_wrapper.bit"]} {
+        file copy -force "${impl_dir}/${p}_wrapper.bit" "D:/vivado_program/lab2/${p}.bit"
+    }
+}
+
+set constrs_dir "${proj_dir}/${proj_name}.srcs/constrs_1/new"
+file mkdir $constrs_dir
+
+foreach xdc_name {part_a.xdc part_b.xdc part_c.xdc} {
+    set src_xdc "D:/vivado_program/lab2/${xdc_name}"
+    set dst_xdc "${constrs_dir}/${xdc_name}"
+    if {[file exists $src_xdc]} {
+        file copy -force $src_xdc $dst_xdc
+    }
+}
+
+foreach f [get_files -of_objects [get_filesets constrs_1]] {
+    set_property USED_IN_SYNTHESIS false $f
+    set_property USED_IN_IMPLEMENTATION false $f
+}
+
+set active_xdc [get_files -quiet -of_objects [get_filesets constrs_1] "*part_b.xdc"]
+if {[llength $active_xdc] == 0} {
+    add_files -fileset constrs_1 -norecurse "${constrs_dir}/part_b.xdc"
+    set active_xdc [get_files -quiet -of_objects [get_filesets constrs_1] "*part_b.xdc"]
+}
+set_property USED_IN_SYNTHESIS true $active_xdc
+set_property USED_IN_IMPLEMENTATION true $active_xdc
+
+update_compile_order -fileset sources_1
+set_property top part_b_wrapper [get_filesets sources_1]
+update_compile_order -fileset sources_1
+
+set bd_file [get_files -quiet "*part_b.bd"]
+if {[llength $bd_file] > 0} {
+    open_bd_design [lindex $bd_file 0]
+    regenerate_bd_layout
+    save_bd_design
+}
+
+puts "=================================================================="
+puts "Switched to Part b!"
+puts "  Active Top Module : part_b_wrapper"
+puts "  Active Constraint : part_b.xdc"
+puts "  Next Step         : Click 'Generate Bitstream' in Flow Navigator"
+puts "=================================================================="
